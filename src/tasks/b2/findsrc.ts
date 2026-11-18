@@ -26,6 +26,7 @@ type partialB2File = {
 function getLocalFileName (sourceFile: string): string {
   const replacements: [RegExp, string][] = [
     [/\.(gif|jpe?g|jfif|png|webp|svg|avif)(\.txt)?$/, ".webp"], // .*.txt for images
+    [/\.p[xs]d$/, ".webp"], // pxd, psd for edited images
     [/\.txt$/, ".webm"], // txt for videos
     [/\.prproj$/, ".webm"], // proproj for videos
   ]
